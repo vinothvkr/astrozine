@@ -1,10 +1,10 @@
 import type { IconMap, SocialLink, Site } from '@/types'
 
 export const SITE: Site = {
-  title: 'astro-erudite',
+  title: 'astrozine',
   description:
-    'astro-erudite is a opinionated, unstyled blogging template—built with Astro, Tailwind, and shadcn/ui.',
-  href: 'https://astro-erudite.vercel.app',
+    'A magazine theme featuring dynamic collections—the first Astro theme with comprehensive collection support. Built with Astro, Tailwind, and shadcn/ui.',
+  href: 'https://astrozine.pages.dev',
   author: 'jktrn',
   locale: 'en-US',
   featuredPostCount: 2,
@@ -28,15 +28,15 @@ export const NAV_LINKS: SocialLink[] = [
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
-    href: 'https://github.com/jktrn',
+    href: 'https://github.com/vinothvkr',
     label: 'GitHub',
   },
   {
-    href: 'https://twitter.com/enscry',
+    href: 'https://twitter.com/_vinothvkr',
     label: 'Twitter',
   },
   {
-    href: 'mailto:jason@enscribe.dev',
+    href: 'mailto:vinothvkr@hotmail.com',
     label: 'Email',
   },
   {

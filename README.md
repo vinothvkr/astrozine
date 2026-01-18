@@ -2,14 +2,14 @@
 
 <div align="center">
 
-## astro-erudite
+## astrozine
 
 ![Stargazers]
 [![License]](LICENSE)
 
 </div>
 
-astro-erudite is an opinionated, unstyled static blogging template built with [Astro](https://astro.build/), [Tailwind](https://tailwindcss.com/), and [shadcn/ui](https://ui.shadcn.com/). Extraordinarily loosely based off the [Astro Micro](https://astro-micro.vercel.app/) theme by [trevortylerlee](https://github.com/trevortylerlee).
+astrozine is a magazine theme featuring dynamic collections—the first Astro theme with comprehensive collection support. Built with [Astro](https://astro.build/), [Tailwind](https://tailwindcss.com/), and [shadcn/ui](https://ui.shadcn.com/). Based on [astro-erudite](https://github.com/jktrn/astro-erudite).
 
 | ![Preview 1](/public/static/preview-1.png) | ![Preview 2](/public/static/preview-2.png) |
 | ------------------------------------------ | ------------------------------------------ |
