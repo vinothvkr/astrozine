@@ -35,3 +35,11 @@ export function getHeadingMargin(depth: number): string {
   }
   return margins[depth] || ''
 }
+
+export function tagToSlug(tag: string): string {
+  return tag.toLowerCase().replace(/\s+/g, '-')
+}
+
+export function slugToTag(slug: string): string {
+  return slug.replace(/-/g, ' ')
+}

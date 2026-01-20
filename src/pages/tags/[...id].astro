@@ -1,29 +1,30 @@
 ---
-import BlogCard from '@/components/BlogCard.astro'
-import Breadcrumbs from '@/components/Breadcrumbs.astro'
-import PageHead from '@/components/PageHead.astro'
-import Layout from '@/layouts/Layout.astro'
-import { getAllTags, getPostsByTag } from '@/lib/data-utils'
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import PageHead from '@/components/PageHead.astro';
+import PostCard from '@/components/PostCard.astro';
+import Layout from '@/layouts/Layout.astro';
+import { getAllTags, getPostsByTag } from '@/lib/data-utils';
+import { tagToSlug } from '@/lib/utils';
 
 export async function getStaticPaths() {
-  const tagMap = await getAllTags()
-  const uniqueTags = Array.from(tagMap.keys())
+  const tagMap = await getAllTags();
+  const uniqueTags = Array.from(tagMap.keys());
 
   return Promise.all(
     uniqueTags.map(async (tag) => {
-      const posts = await getPostsByTag(tag)
+      const posts = await getPostsByTag(tag);
       return {
-        params: { id: tag },
+        params: { id: tagToSlug(tag) },
         props: {
           tag,
           posts,
         },
-      }
+      };
     }),
-  )
+  );
 }
 
-const { tag, posts } = Astro.props
+const { tag, posts } = Astro.props;
 ---
 
 <Layout class="max-w-3xl">
@@ -44,7 +45,7 @@ const { tag, posts } = Astro.props
     {
       posts.map((post) => (
         <li>
-          <BlogCard entry={post} />
+          <PostCard entry={post} />
         </li>
       ))
     }

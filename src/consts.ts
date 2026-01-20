@@ -11,15 +11,24 @@ export const SITE: Site = {
   postsPerPage: 3,
 }
 
+export const ANALYTICS = {
+  google: import.meta.env.PUBLIC_GOOGLE_ANALYTICS_ID || '',
+};
+
+export const CAROUSEL_ITEMS = [
+  {
+    image: '/images/carousel/welcome-intro.svg',
+    link: '/',
+    alt: 'Welcome Intro',
+  },
+  {
+    image: '/images/carousel/about.svg',
+    link: '/about',
+    alt: 'About',
+  },
+];
+
 export const NAV_LINKS: SocialLink[] = [
-  {
-    href: '/blog',
-    label: 'blog',
-  },
-  {
-    href: '/authors',
-    label: 'authors',
-  },
   {
     href: '/about',
     label: 'about',

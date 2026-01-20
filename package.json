@@ -51,7 +51,7 @@
     "prettier-plugin-tailwindcss": "^0.6.11"
   },
   "prettier": {
-    "semi": false,
+    "semi": true,
     "singleQuote": true,
     "plugins": [
       "prettier-plugin-astro",

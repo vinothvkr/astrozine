@@ -1,0 +1,85 @@
+---
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import PageHead from '@/components/PageHead.astro';
+import PostCard from '@/components/PostCard.astro';
+import PaginationComponent from '@/components/ui/pagination';
+import { SITE } from '@/consts';
+import type { CollectionName } from '@/content.config';
+import Layout from '@/layouts/Layout.astro';
+import { getAllPosts, groupPostsByYear } from '@/lib/data-utils';
+import { calculateWordCountFromHtml, readingTime } from '@/lib/utils';
+import type { PaginateFunction } from 'astro';
+import type { CollectionEntry } from 'astro:content';
+import { render } from 'astro:content';
+
+export async function getStaticPaths({
+  paginate,
+}: {
+  paginate: PaginateFunction;
+}) {
+  const allPosts = await getAllPosts();
+  return paginate(allPosts, { pageSize: SITE.postsPerPage });
+}
+
+const { page } = Astro.props;
+
+// Calculate read time for each post
+const postsWithReadTime = await Promise.all(
+  page.data.map(async (post: CollectionEntry<CollectionName>) => {
+    const { Content } = await render(post);
+    const contentString = Content.toString();
+    const wordCount = calculateWordCountFromHtml(contentString);
+    return {
+      post,
+      readTime: readingTime(wordCount),
+    };
+  }),
+);
+
+// Create a map for quick lookup
+const readTimeMap = new Map(
+  postsWithReadTime.map(({ post, readTime }) => [post.id, readTime]),
+);
+
+const postsByYear = groupPostsByYear(page.data);
+const years = Object.keys(postsByYear).sort(
+  (a, b) => parseInt(b) - parseInt(a),
+);
+---
+
+<Layout class="max-w-3xl">
+  <PageHead slot="head" title="All Posts" />
+  <Breadcrumbs
+    items={[
+      { label: 'Posts', href: '/posts' },
+      { label: `Page ${page.currentPage}` },
+    ]}
+  />
+
+  <div class="flex min-h-[calc(100vh-18rem)] flex-col gap-y-8">
+    {
+      years.map((year) => (
+        <section class="flex flex-col gap-y-4">
+          <div class="font-medium">{year}</div>
+          <ul class="flex flex-col gap-4">
+            {postsByYear[year].map((post) => (
+              <li>
+                <PostCard
+                  entry={post}
+                  readTime={readTimeMap.get(post.id) || '0 min'}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+
+  <PaginationComponent
+    currentPage={page.currentPage}
+    totalPages={page.lastPage}
+    baseUrl="/posts/"
+    client:load
+  />
+</Layout>

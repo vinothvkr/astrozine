@@ -72,10 +72,6 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
-  server: {
-    port: 1234,
-    host: true,
-  },
   devToolbar: {
     enabled: false,
   },

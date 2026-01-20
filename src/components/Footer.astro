@@ -1,8 +1,8 @@
 ---
 import { Separator } from '@/components/ui/separator'
-import { SOCIAL_LINKS } from '@/consts'
-import Link from './Link.astro'
-import SocialIcons from './SocialIcons.astro'
+import { SOCIAL_LINKS } from '@/consts';
+import Link from './Link.astro';
+import SocialIcons from './SocialIcons.astro';
 ---
 
 <footer
@@ -15,12 +15,21 @@ import SocialIcons from './SocialIcons.astro'
     <Separator orientation="vertical" className="hidden h-4! sm:block" />
     <p class="text-muted-foreground text-sm">
       Made with 🤍 by <Link
-        href="https://github.com/jktrn"
+        href="https://github.com/vinothvkr"
         class="text-foreground"
         external
-        underline>enscribe</Link
+        underline>VinothVKR</Link
       >!
     </p>
+  </div>
+  <div class="flex flex-wrap gap-2">
+    <Link
+      href="/about"
+      aria-label="About"
+      title="About"
+      class="text-muted-foreground text-sm underline decoration-transparent underline-offset-[3px] transition-colors duration-200 hover:decoration-inherit"
+      >About</Link
+    >
   </div>
   <SocialIcons links={SOCIAL_LINKS} />
 </footer>

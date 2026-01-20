@@ -1,0 +1,23 @@
+<svg width="1200" height="384" viewBox="0 0 1200 384" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Welcome Intro Carousel Banner</title>
+  <desc id="desc">A minimal welcome banner for the Astrozine carousel with calm gradients and headline text</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="384" fill="url(#bg)" rx="32" />
+  <rect x="64" y="64" width="280" height="8" fill="#38bdf8" opacity="0.8" />
+  <rect x="64" y="84" width="190" height="8" fill="#22d3ee" opacity="0.7" />
+  <rect x="64" y="104" width="150" height="8" fill="#38bdf8" opacity="0.5" />
+  <rect x="620" y="252" width="280" height="8" fill="#38bdf8" opacity="0.6" />
+  <rect x="620" y="272" width="210" height="8" fill="#22d3ee" opacity="0.5" />
+  <circle cx="1010" cy="110" r="90" fill="#38bdf8" opacity="0.12" />
+  <circle cx="220" cy="320" r="120" fill="#22d3ee" opacity="0.08" />
+  <text x="64" y="190" fill="#e2e8f0" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="700">Welcome to Astrozine</text>
+  <text x="64" y="234" fill="#cbd5e1" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="28" font-weight="500">Discover opinionated tech writing, guides, and case studies.</text>
+  <text x="64" y="272" fill="#94a3b8" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="500">Built with Astro, Tailwind, and shadcn/ui.</text>
+  <rect x="64" y="300" width="200" height="52" rx="12" fill="#38bdf8" />
+  <text x="98" y="333" fill="#0f172a" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700">Start Reading</text>
+</svg>
