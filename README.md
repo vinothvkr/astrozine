@@ -1,4 +1,4 @@
-![Showcase Card](/public/static/twitter-card.png)
+![Showcase Card](/public/static/1200x630.png)
 
 <div align="center">
 
@@ -10,10 +10,6 @@
 </div>
 
 astrozine is a magazine theme featuring dynamic collections—the first Astro theme with comprehensive collection support. Built with [Astro](https://astro.build/), [Tailwind](https://tailwindcss.com/), and [shadcn/ui](https://ui.shadcn.com/). Based on [astro-erudite](https://github.com/jktrn/astro-erudite).
-
-| ![Preview 1](/public/static/preview-1.png) | ![Preview 2](/public/static/preview-2.png) |
-| ------------------------------------------ | ------------------------------------------ |
-| ![Preview 3](/public/static/preview-3.png) | ![Preview 4](/public/static/preview-4.png) |
 
 > [!NOTE]
 > To learn more about why this template exists, read [The State of Static Blogs in 2024](https://astro-erudite.vercel.app/blog/the-state-of-static-blogs), where I share my take on what constitutes a great blogging template and my goals while developing this one.
