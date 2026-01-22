@@ -1,0 +1,10 @@
+---
+import { CAROUSEL_ITEMS } from '@/consts';
+import { Carousel } from './ui/carousel';
+---
+
+<section>
+  <div class="mx-auto flex w-full">
+    <Carousel client:load items={CAROUSEL_ITEMS} autoplayInterval={5000} />
+  </div>
+</section>

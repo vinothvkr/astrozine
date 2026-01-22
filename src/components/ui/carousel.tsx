@@ -42,9 +42,9 @@ export function Carousel({
   }, [autoplayInterval, nextSlide]);
 
   return (
-    <div className={`relative mx-auto w-full max-w-5xl ${className}`}>
+    <div className={`relative mx-auto w-full ${className}`}>
       {/* Main Image Display */}
-      <div className="relative h-48 overflow-hidden rounded-lg sm:h-64 md:h-80 lg:h-96">
+      <div className="relative h-48 overflow-hidden sm:h-64 md:h-80 lg:h-96">
         {items.map((item, index) => (
           <div
             key={index}
@@ -66,7 +66,7 @@ export function Carousel({
       </div>
 
       {/* Previous Button */}
-      <button
+      {/* <button
         onClick={prevSlide}
         className="absolute top-1/2 left-4 -translate-y-1/2 rounded-full bg-white/80 p-2 text-gray-800 shadow-lg transition-all hover:bg-white"
         aria-label="Previous slide"
@@ -85,10 +85,10 @@ export function Carousel({
             d="M15.75 19.5L8.25 12l7.5-7.5"
           />
         </svg>
-      </button>
+      </button> */}
 
       {/* Next Button */}
-      <button
+      {/* <button
         onClick={nextSlide}
         className="absolute top-1/2 right-4 -translate-y-1/2 rounded-full bg-white/80 p-2 text-gray-800 shadow-lg transition-all hover:bg-white"
         aria-label="Next slide"
@@ -107,7 +107,7 @@ export function Carousel({
             d="M8.25 4.5l7.5 7.5-7.5 7.5"
           />
         </svg>
-      </button>
+      </button> */}
 
       {/* Dots Indicator */}
       <div className="absolute bottom-10 left-1/2 flex -translate-x-1/2 gap-2">

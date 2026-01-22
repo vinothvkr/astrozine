@@ -1,4 +1,4 @@
-<svg width="1200" height="384" viewBox="0 0 1200 384" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">About Carousel Banner</title>
   <desc id="desc">A minimal about banner for the Astrozine carousel with geometric accents and supporting text</desc>
   <defs>
@@ -7,7 +7,7 @@
       <stop offset="100%" stop-color="#0f172a" />
     </linearGradient>
   </defs>
-  <rect width="1200" height="384" fill="url(#bg)" rx="32" />
+  <rect x="-100%" width="300%" height="384" fill="url(#bg)" rx="0" />
   <rect x="780" y="70" width="120" height="120" rx="24" fill="#38bdf8" opacity="0.14" />
   <rect x="930" y="120" width="140" height="140" rx="30" fill="#22d3ee" opacity="0.10" />
   <circle cx="320" cy="300" r="120" fill="#38bdf8" opacity="0.09" />
